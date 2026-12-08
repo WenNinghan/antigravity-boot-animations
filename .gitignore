@@ -1,0 +1,9 @@
+build/
+assets/
+backup-original/
+*.exe
+*.mp4
+*.ttf
+*.zip
+.tmp/
+.agba-*
